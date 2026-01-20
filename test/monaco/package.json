@@ -11,9 +11,9 @@
     "test": "node runner.js"
   },
   "devDependencies": {
-    "@types/chai": "^4.2.14",
+    "@types/chai": "^4.2.22",
     "axe-playwright": "^2.1.0",
-    "chai": "^4.2.0",
+    "chai": "^4.5.0",
     "warnings-to-errors-webpack-plugin": "^2.3.0"
   }
 }
