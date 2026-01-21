@@ -135,8 +135,8 @@
   "devDependencies": {
     "@types/node": "22.x",
     "@types/node-fetch": "^2.5.7",
-    "@types/randombytes": "^2.0.0",
-    "@types/sha.js": "^2.4.0",
+    "@types/randombytes": "^2.0.3",
+    "@types/sha.js": "^2.4.4",
     "@types/uuid": "8.0.0"
   },
   "dependencies": {
